@@ -1,4 +1,5 @@
-﻿using System;
+// ---ЛАБАРАТОРНАЯ РАБОТА ПО ОСНОВАМ ПРОГРАММИРОВАНИЯ НОМЕР 4---
+using System;
 using System.ComponentModel.Design;
 using System.Diagnostics;
 
@@ -458,4 +459,5 @@ static bool ConfirmExit()
             }
         }
     }
+
 }
